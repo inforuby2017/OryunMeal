@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@font-face {
+  font-family: 'GmarketSans';
+  font-weight: 300;
+  src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansLight.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'GmarketSans';
+  font-weight: 500;
+  src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansMedium.woff') format('woff');
+}
+
+@font-face {
+  font-family: 'GmarketSans';
+  font-weight: 700;
+  src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2001@1.1/GmarketSansBold.woff') format('woff');
+}
+
+@theme {
+  --font-sans: 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-display: 'GmarketSans', 'Apple SD Gothic Neo', 'Plus Jakarta Sans', 'Noto Sans KR', sans-serif;
+  
+  /* Brand colors matching Natural Tones design theme */
+  --color-primary: #5a5a40;
+  --color-primary-container: #7d7d5c;
+  --color-on-primary-container: #faf9f6;
+  --color-secondary: #7d7d5c;
+  --color-secondary-container: #e8e7e2;
+  --color-on-secondary-container: #5a5a40;
+  --color-tertiary: #5a5a40;
+  --color-tertiary-container: #e8e7e2;
+  --color-on-tertiary-container: #7d7d5c;
+  --color-background-cream: #faf9f6;
+  --color-surface-card: #ffffff;
+  --color-surface-container-low: #faf9f6;
+  --color-surface-container-high: #e8e7e2;
+  --color-on-surface: #1f1f1f;
+  --color-on-surface-variant: #5a5a40;
+  --color-outline-variant: #e8e7e2;
+  --color-error-warm: #ba1a1a;
+  --color-error-container: #ffdad6;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-background-cream);
+  color: var(--color-on-surface);
+  min-height: 100vh;
+}
+
+/* Scrollbar behaviors */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+/* Custom shadow to mimic soft organic olive look */
+.olive-shadow {
+  box-shadow: 0 10px 25px -5px rgba(90, 90, 64, 0.05), 0 8px 10px -6px rgba(90, 90, 64, 0.05);
+}
